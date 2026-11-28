@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f6f2">
+  <title>Harbor — Home Payment Planner</title>
+  <style>
+    :root{--bg:#f5f6f2;--paper:#fff;--ink:#1e302e;--muted:#7a8984;--line:#e7ece7;--green:#176b5c;--green2:#dff0e9;--gold:#dfaa58;--blue:#6689a1;--soft:#f8faf7;--shadow:0 14px 42px #163c2c0c}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}button,input,select{font:inherit}button{cursor:pointer}.page{max-width:1200px;margin:auto;padding:26px 30px 42px}.header{display:flex;align-items:center;justify-content:space-between;margin-bottom:40px}.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}.mark{width:38px;height:38px;border-radius:13px;display:grid;place-items:center;color:#fff;background:var(--green);font-size:20px}.brand-name{font-weight:800;letter-spacing:-.5px;font-size:19px}.header-tag{font-size:12px;color:var(--muted);background:#edf1eb;border:1px solid var(--line);padding:7px 12px;border-radius:99px}.hero{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:24px}.eyebrow{font-size:11px;letter-spacing:1.4px;text-transform:uppercase;font-weight:750;color:var(--green)}h1{font-size:clamp(30px,5vw,48px);line-height:1.08;letter-spacing:-2px;margin:8px 0 10px;color:#1c302d}.hero p{color:var(--muted);margin:0;max-width:590px}.reset{flex:0 0 auto;border:1px solid var(--line);background:#fff;color:#576861;border-radius:9px;padding:10px 14px;font-size:13px;font-weight:650}.reset:hover{border-color:#bdd5c8;background:#fbfdfb}.layout{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(340px,.85fr);gap:20px;align-items:start}.panel{background:var(--paper);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}.form-panel{padding:24px}.section-heading{display:flex;align-items:flex-start;gap:12px;margin-bottom:19px}.section-icon{width:39px;height:39px;border-radius:12px;background:#edf5ef;color:var(--green);display:grid;place-items:center;font-size:18px;flex:0 0 auto}.section-heading h2,.result-heading h2{font-size:17px;letter-spacing:-.35px;margin:0}.section-heading p,.result-heading p{margin:3px 0 0;color:var(--muted);font-size:12px}.section-label{margin:23px 0 12px;padding-top:18px;border-top:1px solid var(--line);font-size:11px;letter-spacing:1px;font-weight:750;color:#74837b;text-transform:uppercase}.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px 13px}.field{display:flex;flex-direction:column;gap:6px;min-width:0}.field label{font-size:12px;font-weight:650;color:#52645c}.hint{font-size:10px;font-weight:450;color:#9aa69f;margin-left:3px}.input-wrap{position:relative}.prefix,.suffix{position:absolute;top:50%;transform:translateY(-50%);color:#87958e;font-size:13px;pointer-events:none}.prefix{left:12px}.suffix{right:12px}.input-wrap input,.field select{width:100%;height:43px;border:1px solid #dde5de;background:#fff;border-radius:9px;padding:0 12px;color:#253b34;outline:none;font-size:13px;transition:.15s}.input-wrap.has-prefix input{padding-left:28px}.input-wrap.has-suffix input{padding-right:42px}.input-wrap input:focus,.field select:focus{border-color:#72a994;box-shadow:0 0 0 3px #78ad961f}.field select{appearance:auto}.budget-note{margin-top:19px;background:#f6f8f4;border:1px solid #edf0e9;border-radius:11px;padding:12px 14px;color:#6b7d73;font-size:11px;line-height:1.55}.result-panel{position:sticky;top:18px;overflow:hidden}.result-top{padding:24px 24px 20px;background:#f1f7f1}.result-heading{display:flex;align-items:center;justify-content:space-between;gap:14px}.pill{white-space:nowrap;background:#e2f1e9;color:#377760;border-radius:99px;padding:6px 9px;font-size:10px;font-weight:700}.total-label{font-size:12px;color:#60756a;margin-top:22px}.total{font-size:clamp(35px,5vw,48px);letter-spacing:-2px;font-weight:800;line-height:1.1;color:#174e42;margin-top:3px}.total span{font-size:14px;letter-spacing:0;font-weight:600;color:#6d7d75}.principal{font-size:12px;color:#6f8077;margin-top:7px}.breakdown{padding:18px 24px 8px}.breakdown-title{font-size:11px;text-transform:uppercase;letter-spacing:1px;font-weight:750;color:#7b8981;margin:0 0 12px}.line{display:flex;align-items:center;justify-content:space-between;padding:8px 0;color:#697a71;font-size:12px}.line strong{font-weight:700;color:#283c34}.line .left{display:flex;align-items:center;gap:9px}.dot{width:8px;height:8px;border-radius:50%;background:var(--green)}.dot.tax{background:var(--gold)}.dot.ins{background:var(--blue)}.dot.pmi{background:#a78bc0}.dot.hoa{background:#d48b73}.rule{height:1px;background:var(--line);margin:7px 0}.bar{display:flex;width:100%;height:8px;overflow:hidden;border-radius:20px;background:#eef1ed;margin:10px 0 4px}.seg{height:100%;min-width:0;transition:width .25s}.seg.pi{background:var(--green)}.seg.tax{background:var(--gold)}.seg.ins{background:var(--blue)}.seg.pmi{background:#a78bc0}.seg.hoa{background:#d48b73}.summary{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:16px 24px 22px}.summary-card{background:#f7f9f5;border:1px solid #edf0e9;border-radius:11px;padding:12px}.summary-card span{display:block;font-size:10px;color:#849188}.summary-card strong{display:block;font-size:17px;letter-spacing:-.3px;margin-top:5px;color:#30473d}.budget-panel{margin-top:16px;padding:18px 20px;background:#fff;border:1px solid var(--line);border-radius:14px}.budget-heading{display:flex;align-items:center;justify-content:space-between;gap:12px}.budget-heading h3{font-size:13px;margin:0}.budget-heading span{font-size:10px;color:#829087}.budget-row{display:flex;justify-content:space-between;align-items:center;margin-top:13px;font-size:12px;color:#708078}.budget-row strong{color:#263b33}.leftover{font-size:22px;font-weight:800;letter-spacing:-.6px;color:var(--green)}.leftover.negative{color:#b65a51}.budget-meter{height:7px;border-radius:99px;background:#eef1ec;overflow:hidden;margin-top:11px}.budget-meter>span{display:block;height:100%;background:#74ae8d;border-radius:99px;transition:width .25s}.disclaimer{margin:22px 0 0;color:#919c95;font-size:10px;line-height:1.6;text-align:center}.footer{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:28px;padding-top:17px;border-top:1px solid #e5eae3;color:#89958d;font-size:10px}.footer strong{color:#61736a}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+    @media(max-width:850px){.page{padding:22px 18px 32px}.layout{grid-template-columns:1fr}.result-panel{position:static}.hero{align-items:flex-start}.form-panel{padding:21px}}
+    @media(max-width:520px){.header{margin-bottom:28px}.header-tag{font-size:10px;padding:6px 9px}.hero{display:block}.reset{margin-top:15px}.grid{grid-template-columns:1fr 1fr;gap:13px 10px}.form-panel{padding:18px 15px}.result-top,.breakdown{padding-left:17px;padding-right:17px}.summary{padding:13px 17px 18px}.total{font-size:38px}.footer{display:block}.footer span{display:block;margin-top:5px}}
+    @media(max-width:360px){.grid{grid-template-columns:1fr}.result-heading{align-items:flex-start;flex-direction:column}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="header">
+      <a href="#main" class="brand" aria-label="Harbor home payment planner">
+        <span class="mark" aria-hidden="true">⌂</span>
+        <span class="brand-name">harbor</span>
+      </a>
+      <span class="header-tag">Home payment planner</span>
+    </header>
+    <section class="hero" id="main">
+      <div>
+        <div class="eyebrow">Plan with more clarity</div>
+        <h1>What could your home cost each month?</h1>
+        <p>Adjust the numbers to estimate a monthly home payment and see how it fits into the budget you enter.</p>
+      </div>
+      <button class="reset" id="resetButton" type="button">↺ &nbsp;Reset example</button>
+    </section>
+
+    <div class="layout">
+      <section class="panel form-panel" aria-labelledby="homeDetailsTitle">
+        <div class="section-heading">
+          <span class="section-icon" aria-hidden="true">⌂</span>
+          <div><h2 id="homeDetailsTitle">Home & loan details</h2><p>Enter a few details to estimate your payment.</p></div>
+        </div>
+        <div class="grid">
+          <div class="field"><label for="homePrice">Home price</label><div class="input-wrap has-prefix"><span class="prefix">$</span><input id="homePrice" type="number" min="0" step="1000" value="420000" inputmode="decimal"></div></div>
+          <div class="field"><label for="downPayment">Down payment</label><div class="input-wrap has-prefix"><span class="prefix">$</span><input id="downPayment" type="number" min="0" step="1000" value="84000" inputmode="decimal"></div></div>
+          <div class="field"><label for="interestRate">Interest rate</label><div class="input-wrap has-suffix"><input id="interestRate" type="number" min="0" max="30" step="0.01" value="6.5" inputmode="decimal"><span class="suffix">% / yr</span></div></div>
+          <div class="field"><label for="loanTerm">Loan term</label><select id="loanTerm"><option value="15">15 years</option><option value="20">20 years</option><option value="30" selected>30 years</option></select></div>
+        </div>
+        <div class="section-label">Monthly home costs</div>
+        <div class="grid">
+          <div class="field"><label for="propertyTax">Property taxes <span class="hint">annual</span></label><div class="input-wrap has-prefix"><span class="prefix">$</span><input id="propertyTax" type="number" min="0" step="100" value="5040" inputmode="decimal"></div></div>
+          <div class="field"><label for="insurance">Home insurance <span class="hint">annual</span></label><div class="input-wrap has-prefix"><span class="prefix">$</span><input id="insurance" type="number" min="0" step="100" value="1800" inputmode="decimal"></div></div>
+          <div class="field"><label for="pmi">Mortgage insurance <span class="hint">monthly</span></label><div class="input-wrap has-prefix"><span class="prefix">$</span><input id="pmi" type="number" min="0" step="10" value="0" inputmode="decimal"></div></div>
+          <div class="field"><label for="hoa">HOA fees <span class="hint">monthly</span></label><div class="input-wrap has-prefix"><span class="prefix">$</span><input id="hoa" type="number" min="0" step="10" value="0" inputmode="decimal"></div></div>
+        </div>
+        <div class="section-label">Budget snapshot <span class="hint">optional</span></div>
+        <div class="grid">
+          <div class="field"><label for="income">Monthly take-home income</label><div class="input-wrap has-prefix"><span class="prefix">$</span><input id="income" type="number" min="0" step="100" value="6500" inputmode="decimal"></div></div>
+          <div class="field"><label for="expenses">Other monthly expenses & debts</label><div class="input-wrap has-prefix"><span class="prefix">$</span><input id="expenses" type="number" min="0" step="100" value="2600" inputmode="decimal"></div></div>
+        </div>
+        <div class="budget-note">Your entries are used only to update this estimate in your browser. This demo does not connect to financial accounts.</div>
+      </section>
+
+      <div>
+        <section class="panel result-panel" aria-labelledby="estimateTitle" aria-live="polite">
+          <div class="result-top">
+            <div class="result-heading"><div><h2 id="estimateTitle">Estimated monthly payment</h2><p>Home payment breakdown</p></div><span class="pill">ESTIMATE</span></div>
+            <div class="total-label">Estimated total</div>
+            <div class="total"><span id="monthlyTotal">$0</span> <span>/ month</span></div>
+            <div class="principal">Loan amount: <strong id="loanAmount">$0</strong></div>
+          </div>
+          <div class="breakdown">
+            <h3 class="breakdown-title">Monthly costs</h3>
+            <div class="line"><span class="left"><i class="dot"></i>Principal & interest</span><strong id="piValue">$0</strong></div>
+            <div class="line"><span class="left"><i class="dot tax"></i>Property taxes</span><strong id="taxValue">$0</strong></div>
+            <div class="line"><span class="left"><i class="dot ins"></i>Home insurance</span><strong id="insuranceValue">$0</strong></div>
+            <div class="line"><span class="left"><i class="dot pmi"></i>Mortgage insurance</span><strong id="pmiValue">$0</strong></div>
+            <div class="line"><span class="left"><i class="dot hoa"></i>HOA fees</span><strong id="hoaValue">$0</strong></div>
+            <div class="bar" aria-label="Payment cost distribution"><span class="seg pi" id="piBar"></span><span class="seg tax" id="taxBar"></span><span class="seg ins" id="insuranceBar"></span><span class="seg pmi" id="pmiBar"></span><span class="seg hoa" id="hoaBar"></span></div>
+          </div>
+          <div class="summary">
+            <div class="summary-card"><span>Total interest over loan term</span><strong id="totalInterest">$0</strong></div>
+            <div class="summary-card"><span>Down payment</span><strong id="downPercent">0%</strong></div>
+          </div>
+        </section>
+        <section class="budget-panel" aria-labelledby="budgetTitle">
+          <div class="budget-heading"><h3 id="budgetTitle">Monthly budget after housing</h3><span>Based on your entries</span></div>
+          <div class="budget-row"><span>Estimated amount remaining</span><strong class="leftover" id="remaining">$0</strong></div>
+          <div class="budget-meter" role="img" id="budgetMeter" aria-label="Remaining monthly budget"><span id="budgetFill"></span></div>
+          <div class="budget-row"><span>Take-home income</span><strong id="incomeValue">$0</strong></div>
+          <div class="budget-row"><span>Other expenses & debts</span><strong id="expensesValue">$0</strong></div>
+        </section>
+      </div>
+    </div>
+    <p class="disclaimer">Planning estimate only, not a loan offer or financial advice. Actual payments may vary. This estimate excludes closing costs, utilities, maintenance, and other loan-specific charges. Check figures and terms with a lender.</p>
+    <footer class="footer"><strong>harbor · Home payment planner</strong><span>Explore the numbers. Make a plan that works for you.</span></footer>
+  </main>
+  <script>
+    (() => {
+      const ids = ['homePrice','downPayment','interestRate','loanTerm','propertyTax','insurance','pmi','hoa','income','expenses'];
+      const fields = Object.fromEntries(ids.map(id => [id, document.getElementById(id)]));
+      const dollars = value => new Intl.NumberFormat('en-US', {style:'currency',currency:'USD',maximumFractionDigits:0}).format(Number.isFinite(value) ? value : 0);
+      const money2 = value => new Intl.NumberFormat('en-US', {style:'currency',currency:'USD',maximumFractionDigits:2}).format(Number.isFinite(value) ? value : 0);
+      const value = id => Math.max(0, Number(fields[id].value) || 0);
+      const setText = (id, text) => { document.getElementById(id).textContent = text; };
+
+      function update() {
+        const price = value('homePrice');
+        const down = Math.min(value('downPayment'), price);
+        const principal = Math.max(0, price - down);
+        const annualRate = Math.min(value('interestRate'), 30) / 100;
+        const months = Math.max(1, Math.round(value('loanTerm') * 12));
+        const monthlyRate = annualRate / 12;
+        const pi = monthlyRate === 0 ? principal / months : principal * monthlyRate / (1 - Math.pow(1 + monthlyRate, -months));
+        const tax = value('propertyTax') / 12;
+        const insurance = value('insurance') / 12;
+        const pmi = value('pmi');
+        const hoa = value('hoa');
+        const total = pi + tax + insurance + pmi + hoa;
+        const interest = Math.max(0, pi * months - principal);
+        const income = value('income');
+        const expenses = value('expenses');
+        const remaining = income - total - expenses;
+
+        setText('monthlyTotal', dollars(total));
+        setText('loanAmount', dollars(principal));
+        setText('piValue', money2(pi));
+        setText('taxValue', money2(tax));
+        setText('insuranceValue', money2(insurance));
+        setText('pmiValue', money2(pmi));
+        setText('hoaValue', money2(hoa));
+        setText('totalInterest', dollars(interest));
+        setText('downPercent', price ? `${((down / price) * 100).toFixed(1)}%` : '0%');
+        setText('remaining', `${dollars(remaining)}${remaining < 0 ? ' short' : ''}`);
+        setText('incomeValue', dollars(income));
+        setText('expensesValue', dollars(expenses));
+        document.getElementById('remaining').classList.toggle('negative', remaining < 0);
+
+        const parts = [pi, tax, insurance, pmi, hoa];
+        const barIds = ['piBar','taxBar','insuranceBar','pmiBar','hoaBar'];
+        barIds.forEach((id, index) => { document.getElementById(id).style.width = total > 0 ? `${(parts[index] / total) * 100}%` : '0%'; });
+        const remainingRatio = income > 0 ? Math.max(0, Math.min(100, (remaining / income) * 100)) : 0;
+        document.getElementById('budgetFill').style.width = `${remainingRatio}%`;
+        document.getElementById('budgetMeter').setAttribute('aria-label', income > 0 ? `${remainingRatio.toFixed(0)} percent of take-home income remains after the entered costs` : 'Enter monthly take-home income to see the budget estimate');
+      }
+
+      ids.forEach(id => fields[id].addEventListener('input', update));
+      document.getElementById('resetButton').addEventListener('click', () => {
+        const defaults = {homePrice:420000,downPayment:84000,interestRate:6.5,loanTerm:30,propertyTax:5040,insurance:1800,pmi:0,hoa:0,income:6500,expenses:2600};
+        Object.entries(defaults).forEach(([id, val]) => { fields[id].value = val; });
+        update();
+        fields.homePrice.focus();
+      });
+      update();
+    })();
+  </script>
+</body>
+</html>
